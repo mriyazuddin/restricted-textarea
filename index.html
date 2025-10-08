@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Restrited TextArea</title>
+  </head>
+  <body>
+    <header>
+      <label for="textarea"><h1>Write Your Message</h1></label>
+    </header>
+    <main>
+      <div class="ta-container">
+        <textarea
+          name="textarea"
+          id="mytextarea"
+          class="text-area original"
+          maxlength="250"
+          cols="75"
+          rows="15"
+        ></textarea>
+        <span id="char-counter" class="counter"></span>
+      </div>
+    </main>
+    <script src="restricted-textarea.js"></script>
+  </body>
+</html>
